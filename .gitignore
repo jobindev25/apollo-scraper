@@ -1,0 +1,37 @@
+
+.clinerules/byterover-rules.md
+.kilocode/rules/byterover-rules.md
+.roo/rules/byterover-rules.md
+.windsurf/rules/byterover-rules.md
+.cursor/rules/byterover-rules.mdc
+.kiro/steering/byterover-rules.md
+.qoder/rules/byterover-rules.md
+.augment/rules/byterover-rules.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Browser session data
+browser_session/
+
+# Debug and temporary files
+debug_*.py
+debug_*.html
+debug_*.png
+*.png
+*.html
+
+# Output data files (CSV and JSON exports)
+apollo_people_*.csv
+apollo_people_*.json
+
+# IDE
+.vscode/
+.idea/
